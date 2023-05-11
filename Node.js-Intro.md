@@ -1,8 +1,14 @@
 ## Comments:
 Comments start with double forward slash
 ```js
-//this is a comment in JavaScript
+// This is a comment in JavaScript
 ```
+
+## Console output (Printing)
+```js
+console.log('Hello World!');
+```
+
 ## Variables:
 In Node.js, you can declare variables using the var, let, or const keywords. var and let are used to declare variables that can be reassigned, while const is used to declare variables that cannot be reassigned.
 
