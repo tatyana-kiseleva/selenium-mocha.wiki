@@ -29,3 +29,47 @@ function add(a, b) {
 console.log(add(2, 3)); // Output: 5
 ```
 
+## Calling a function from another file:
+You can call a function defined in another file by exporting the function from the file and importing it in the file where you want to use it. You can use the require function to import the module containing the function.
+
+Example:
+
+File 1: **add.js**
+
+```js
+function add(a, b) {
+  return a + b;
+}
+
+module.exports = add;
+
+```
+File 2: **app.js**
+
+```js
+const add = require('./add');
+
+console.log(add(2, 3)); // Output: 5
+```
+
+##  Async and Await:
+Async and Await are keywords in Node.js that are used to handle asynchronous code in a synchronous way. Async functions return a Promise, and you can use the Await keyword inside an async function to wait for the Promise to resolve before continuing with the code.
+
+Example:
+
+```js
+function getUser() {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve({ name: "John", age: 30 });
+    }, 2000);
+  });
+}
+
+async function displayUser() {
+  const user = await getUser();
+  console.log(user);
+}
+
+displayUser(); // Output: { name: "John", age: 30 }
+```
